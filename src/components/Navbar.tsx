@@ -27,9 +27,15 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="font-sans text-xl md:text-2xl font-light tracking-[0.2em] uppercase"
+          className="group flex flex-col justify-center"
         >
-          Realty Homes
+          <span className="font-serif text-2xl md:text-3xl tracking-tight uppercase flex items-center gap-1.5 leading-none">
+            <span className="font-bold">Realty</span>
+            <span className="font-light text-[var(--color-brand-gold)]">Homes</span>
+          </span>
+          <span className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] font-medium mt-1.5 text-inherit opacity-60 group-hover:opacity-100 transition-opacity duration-500">
+            Luxury Real Estate
+          </span>
         </Link>
 
         {/* Desktop Nav */}
